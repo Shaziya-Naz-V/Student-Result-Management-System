@@ -1,0 +1,68 @@
+*{
+    margin:0;
+    padding:0;
+}
+body{
+  background-color: gainsboro;
+}
+#wholeform{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height:100vh;
+}
+#fr{
+  width:300px;
+  height:350px;
+  border: 2px solid black;
+  border-radius: 5px;
+  padding-top:10px;
+  background-color: white;
+}
+h1{
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin:5px;
+}
+#whole{
+  margin-top:10px;
+}
+#btnfr{
+  height:50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.btn{
+  width: 130px;
+  height: 30px;
+  background-color: transparent;
+  border: 1px solid gray;
+  border-radius: 3px;
+  font-size: medium;
+  cursor: pointer;
+}
+#in{
+  margin-top:10px;
+  margin-left: 20px;
+}
+input{
+  width:250px;
+  height:25px;
+  background-color: transparent;
+  border: 1px solid gray;
+  border-radius:10px;
+  margin-bottom:10px;
+  padding: 4px;
+}
+#log{
+  width:250px;
+  height:30px;
+  margin:10px;
+  font-size: large;
+  background-color: rgb(75, 75, 225);
+  border-radius:8px;
+  border: none;
+  color: white;
+  cursor: pointer;
+}

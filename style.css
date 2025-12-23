@@ -1,0 +1,126 @@
+*{
+    margin:0%;
+    padding:0%;
+}
+body{
+     background-color: gainsboro;
+}
+#nav{
+    height:50px;
+    margin:10px;
+    background-color: rgb(76, 76, 192);
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    color:white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#heading{
+    margin:20px;
+    height:35px;
+    background-color: rgb(201, 196, 196);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#stud-details{
+    margin: 20px;
+    height: 150px;
+    background-color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding-top: 5px;
+    padding-left: 30px;
+}
+p{
+    margin-top:10px;
+}
+#result-table{
+    height:200px;
+    margin: 20px;
+    background-color:rgb(201, 196, 196) ;
+}
+#result-table h3{
+    padding-top: 10px;
+    text-align: center;
+}
+table{
+    border-collapse: collapse;
+    width:98%;
+    margin :12px;
+}
+th,td{
+    border: 1px solid black;
+    padding:8px;
+}
+th{
+    background-color: rgb(76, 76, 192);
+    color:white;
+}
+.center{
+    text-align: center;
+}
+tr:nth-child(even){
+    background-color: rgb(163, 161, 161);
+} 
+#result{
+    height:130px;
+    border:1px solid rgb(28, 127, 28);
+    background-color: rgb(202, 220, 202);
+    text-align: center;
+    margin: 20px;
+}
+#result h2{
+    background-color: rgb(62, 117, 62);
+    color : white;
+    height: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#contact{
+    height:70px;
+    background-color: rgb(78, 76, 76);
+    color: white;
+    text-align: center;
+    padding-top: 10px ;
+    margin:10px;
+}
+@media screen and (max-width:718px){
+    #nav{
+        height:auto;
+        font-size:15px;
+        padding: 5px;
+    }
+     table{
+        width:95%;
+    }
+    #result h2{
+        font-size: 20px;
+    }
+    #result h3{
+        font-size:18px;
+    }
+    #contact{
+        padding: 10px;
+    }
+}
+@media screen and (max-width:414px){
+    #nav{
+        height:auto;
+        font-size: 10px;
+        padding: 7px;
+    }
+    table{
+        width:93%;
+    }
+    #result h2{
+        font-size: 15px;
+    }
+    #result h3{
+        font-size:15px;
+    }
+    #contact{
+        padding: 10px;
+    }
+}
